@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* light mode */
+:root {
+    --primary-color: aliceblue;
+    --secondary-color: black;
+}
+
+/* dark mode */
+.dark-mode {
+    --primary-color: black;
+    --secondary-color: aliceblue;
+}
+header {
+    background-color: var(--primary-color);
+    height: 100vh;
+    width: 100%;
+}
+
+header .banner img {
+    width: 800px;
+    height: 600px;
+    position: absolute;
+    right: 0;
+    top: 13%;
+}
+header .intro {
+    position: relative;
+    top: 30%;
+    margin-left: 50px;
+}
+header .intro h1 {
+    font-size: 60px;
+    font-weight: bold;
+    font-family: 'Georgia', sans-serif;
+    color: blue;
+}
+header .intro p {
+    font-size: 18px;
+    color: var(--secondary-color);
+    padding-top: 5px;
+}
+header .intro button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+header .icons-wa {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+header .navbar {
+    display: flex;
+    background-color: blue;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+
+}
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: auto;
+}
+.navbar a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 35px;
+}
+header #icons{
+    cursor: pointer;
+    width: 50px;
+}
+header .logo {
+    color: white;
+    font-size: 20px;
+    padding: 14px 16px;
+    margin: 0;
+}
